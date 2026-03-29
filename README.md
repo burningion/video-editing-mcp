@@ -245,3 +245,8 @@ A reasonable way to follow along as you're workin on the project is to open a te
 ```bash
 $ tail -n 90 -f app.log
 ```
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/burningion-video-editing-mcp).
+
